@@ -1,0 +1,6 @@
+{
+  "name": "Rozsathi",
+  "description": "Gaon ka apna Mistri App - Easy service booking for rural and semi-urban users",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
